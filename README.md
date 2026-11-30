@@ -23,6 +23,8 @@ Bellbuoy TV puts your TV, movies, music and radio in plain lists you can move th
 
 Line things up from any service in one playlist: a movie on Netflix, then one on Paramount+, then an episode on Peacock; or songs from Spotify, YouTube Music and your own files. Control+U adds the selected item to Up next; Control+Shift+U adds it to a playlist of your own.
 
+In the player, H turns shuffle on or off, and R repeats the current item or the whole list.
+
 ## Your choice of services
 
 Settings has a list of every service: uncheck the ones you don't use and they're left out. Put your ZIP code in Settings and YouTube TV's local channels play even on wireless home internet.
