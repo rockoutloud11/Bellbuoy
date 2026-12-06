@@ -16,8 +16,13 @@ Bellbuoy TV puts your TV, movies, music and radio in plain lists you can move th
 - **Apple Music**, with your Apple Music subscription: search, For You, charts, your library and playlists.
 - **YouTube Music:** songs, albums, artists and playlists, and your own library with your Google account.
 - **Podcasts:** any podcast, free with no account; follow shows, hear their newest episodes, and pick up where you left off.
+- **Old-time radio:** classic radio shows like Gunsmoke, Suspense, Dragnet and The Shadow, free from the Internet Archive.
+- **Audiobooks:** free public-domain audiobooks from LibriVox, chapter by chapter, with who reads each one.
+- **Classic TV and movies:** old movies and TV from the Internet Archive, free: film noir, sci-fi and horror, comedies, silent films, cartoons, TV from the 1940s to the 1990s, and old TV commercials.
 - **Audio description:** each service's described titles in one place, played with description on.
 - **Your own files:** videos, music and playlists on your computer or a drive, with album art, in folders you choose.
+
+Old-time radio and Classic TV and movies come from the Internet Archive (archive.org). Bellbuoy doesn't host, upload or choose any of it: it only lists and plays what the Archive makes available, the same way a web browser would. What's there, whether it stays up, and its copyright are up to the Archive and the people who upload to it.
 
 ## Playlists across services
 
