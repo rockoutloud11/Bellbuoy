@@ -11,7 +11,7 @@ Bellbuoy TV puts your TV, movies, music and radio in plain lists you can move th
 - **Your own subscriptions:** Netflix, Prime Video, Paramount+, HBO Max, discovery+, Peacock, Apple TV, Disney+ (with Hulu and ESPN) and YouTube TV (live channels you can pause and go back in, guide, recordings, and recording shows).
 - **Radio:** local AM and FM stations and tens of thousands of internet stations, with song names.
 - **News:** local TV news from around the country, nearest to you first; live news channels from the free services in one place; and the latest news updates to listen to from NPR, ABC, Fox, the BBC and more, played one after another like a briefing.
-- **SiriusXM**, with your own account: every channel, shows and podcasts, and live game scores.
+- **SiriusXM**, with your own account: every channel (skip songs where SiriusXM allows it), your Library, shows and podcasts, and live game scores.
 - **Spotify**, with your own account: songs, albums, artists and playlists, Made For You, your library and podcasts; like songs and make and edit playlists.
 - **Apple Music**, with your Apple Music subscription: search, For You, charts, your library and playlists.
 - **YouTube Music:** songs, albums, artists and playlists, and your own library with your Google account.
