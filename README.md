@@ -20,6 +20,7 @@ Bellbuoy TV puts your TV, movies, music and radio in plain lists you can move th
 - **Audiobooks:** free public-domain audiobooks from LibriVox, chapter by chapter, with who reads each one.
 - **Classic TV and movies:** old movies and TV from the Internet Archive, free: film noir, sci-fi and horror, comedies, silent films, cartoons, TV from the 1940s to the 1990s, and old TV commercials.
 - **Audio description:** each service's described titles in one place, played with description on.
+- **Christmas**, from the day after Thanksgiving through January 6: each service's holiday collections and channels, audio described Christmas titles from every service in one list, classic Christmas TV and cartoons, Christmas radio, SiriusXM's holiday channels, old-time radio Christmas shows and Christmas audiobooks.
 - **Your own files:** videos, music and playlists on your computer or a drive, with album art, in folders you choose.
 
 Old-time radio and Classic TV and movies come from the Internet Archive (archive.org). Bellbuoy doesn't host, upload or choose any of it: it only lists and plays what the Archive makes available, the same way a web browser would. What's there, whether it stays up, and its copyright are up to the Archive and the people who upload to it.
