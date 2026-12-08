@@ -7,7 +7,7 @@ Bellbuoy TV puts your TV, movies, music and radio in plain lists you can move th
 ## What it plays
 
 - **Your Plex server**, plus Plex's free movies and Live TV.
-- **Free services:** Pluto TV, Tubi, PBS, Xumo Play, The Roku Channel and YouTube.
+- **Free services:** Pluto TV, Tubi, PBS, Xumo Play, The Roku Channel and YouTube (sign in for your subscriptions, playlists, and the channels you're a paying member of, with their members-only videos).
 - **Your own subscriptions:** Netflix, Prime Video, Paramount+, HBO Max, discovery+, Peacock, Apple TV, Disney+ (with Hulu and ESPN) and YouTube TV (live channels you can pause and go back in, guide, recordings, and recording shows).
 - **Radio:** local AM and FM stations and tens of thousands of internet stations, with song names.
 - **News:** local TV news from around the country, nearest to you first; live news channels from the free services in one place; and the latest news updates to listen to from NPR, ABC, Fox, the BBC and more, played one after another like a briefing.
